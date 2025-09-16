@@ -1,0 +1,12 @@
+[package]
+name = "rendevous_hash_topology"
+version = "0.1.0"
+authors = ["Dr. Christian Geuer-Pollmann"]
+edition = "2021"
+
+[lib]
+name = "rendevous_hash_topology"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = "0.36.2"
